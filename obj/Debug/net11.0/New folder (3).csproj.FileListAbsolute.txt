@@ -1,0 +1,16 @@
+C:\Users\Lenovo\OneDrive\Desktop\New folder (3)\bin\Debug\net11.0\New folder (3).exe
+C:\Users\Lenovo\OneDrive\Desktop\New folder (3)\bin\Debug\net11.0\New folder (3).deps.json
+C:\Users\Lenovo\OneDrive\Desktop\New folder (3)\bin\Debug\net11.0\New folder (3).runtimeconfig.json
+C:\Users\Lenovo\OneDrive\Desktop\New folder (3)\bin\Debug\net11.0\New folder (3).runtimeconfig.dev.json
+C:\Users\Lenovo\OneDrive\Desktop\New folder (3)\bin\Debug\net11.0\New folder (3).dll
+C:\Users\Lenovo\OneDrive\Desktop\New folder (3)\bin\Debug\net11.0\New folder (3).pdb
+C:\Users\Lenovo\OneDrive\Desktop\New folder (3)\obj\Debug\net11.0\New folder (3).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\OneDrive\Desktop\New folder (3)\obj\Debug\net11.0\New folder (3).AssemblyInfoInputs.cache
+C:\Users\Lenovo\OneDrive\Desktop\New folder (3)\obj\Debug\net11.0\New folder (3).AssemblyInfo.cs
+C:\Users\Lenovo\OneDrive\Desktop\New folder (3)\obj\Debug\net11.0\New folder (3).csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\OneDrive\Desktop\New folder (3)\obj\Debug\net11.0\New folder (3).dll
+C:\Users\Lenovo\OneDrive\Desktop\New folder (3)\obj\Debug\net11.0\refint\New folder (3).dll
+C:\Users\Lenovo\OneDrive\Desktop\New folder (3)\obj\Debug\net11.0\New folder (3).pdb
+C:\Users\Lenovo\OneDrive\Desktop\New folder (3)\obj\Debug\net11.0\New folder (3).genruntimeconfig.cache
+C:\Users\Lenovo\OneDrive\Desktop\New folder (3)\obj\Debug\net11.0\ref\New folder (3).dll
+C:\Users\Lenovo\OneDrive\Desktop\New folder (3)\obj\Debug\net11.0\New fold.C401745A.Up2Date
